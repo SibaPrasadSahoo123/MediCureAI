@@ -1,0 +1,2 @@
+# MediCureAI
+Hospital Management system
